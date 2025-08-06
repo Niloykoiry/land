@@ -42,7 +42,7 @@ export default function Navbar() {
 
   return (
     <nav
-      className="w-full fixed top-0 left-0 z-30 border-b border-[#FFD700]/10 bg-black/30 backdrop-blur-md" // Removed shadow-lg
+      className="fixed top-0 left-0 right-0 z-30 border-b border-[#FFD700]/10 bg-black/30 backdrop-blur-md"
       style={{ minHeight: "88px" }}
     >
       <div
@@ -55,29 +55,7 @@ export default function Navbar() {
           className="flex items-center gap-2 text-2xl font-extrabold tracking-widest text-[#FFD700] drop-shadow-lg hover:text-white transition"
           style={{ minHeight: "56px" }}
         >
-          <svg
-            className="w-7 h-7 text-[#FFD700]"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth={2}
-            viewBox="0 0 24 24"
-          >
-            <circle
-              cx="12"
-              cy="12"
-              r="10"
-              stroke="#FFD700"
-              strokeWidth="2"
-              fill="none"
-            />
-            <path
-              d="M8 12l2 2 4-4"
-              stroke="#FFD700"
-              strokeWidth="2"
-              fill="none"
-            />
-          </svg>
-          Probashi Palli
+          <img src="/images/projects/logo2.png" alt="" className="h-20" />
         </a>
         <ul className="hidden md:flex space-x-8 h-full items-center">
           {navOptions.map((option) =>
@@ -211,7 +189,7 @@ export default function Navbar() {
       </div>
       {/* Mobile nav */}
       {navOpen && (
-        <ul className="md:hidden absolute top-[88px] left-0 w-full bg-black/70 backdrop-blur-md shadow-lg flex flex-col items-center py-4 space-y-2 animate-fade-in-down z-40">
+        <ul className="md:hidden absolute top-[88px] left-0 w-screen overflow-x-hidden bg-black/70 backdrop-blur-md shadow-lg flex flex-col items-center py-4 space-y-2 animate-fade-in-down z-40">
           {navOptions.map((option) =>
             option.submenu ? (
               <li key={option.label} className="w-full text-center">

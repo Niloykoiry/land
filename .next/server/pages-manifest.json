@@ -2,8 +2,7 @@
   "/_app": "pages/_app.js",
   "/_error": "pages/_error.js",
   "/_document": "pages/_document.js",
-  "/booking-form": "pages/booking-form.js",
   "/": "pages/index.js",
   "/video-gallery": "pages/video-gallery.js",
-  "/brochure": "pages/brochure.js"
+  "/projects/green-valley": "pages/projects/green-valley.js"
 }
